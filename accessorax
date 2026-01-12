@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AccessoraX | Professional Ecommerce Accessibility</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+    <style>
+        .gradient-text { background: linear-gradient(90deg, #2563eb, #7c3aed); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        .section-padding { padding: 100px 20px; }
+    </style>
+</head>
+<body class="bg-white text-slate-900 font-sans leading-relaxed">
+
+    <nav class="fixed w-full bg-white/80 backdrop-blur-md z-50 border-b border-slate-100 py-4">
+        <div class="max-w-6xl mx-auto flex justify-between items-center px-6">
+            <div class="text-2xl font-bold gradient-text">AccessoraX</div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#problem" class="hover:text-blue-600 transition">The Problem</a>
+                <a href="#services" class="hover:text-blue-600 transition">Services</a>
+                <a href="#packages" class="hover:text-blue-600 transition">Pricing</a>
+            </div>
+            <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full text-sm font-semibold hover:bg-blue-700 transition">Free Micro-Audit</a>
+        </div>
+    </nav>
+
+    <section class="section-padding pt-40 text-center animate__animated animate__fadeIn">
+        <div class="max-w-4xl mx-auto">
+            <span class="bg-blue-50 text-blue-600 px-4 py-1 rounded-full text-xs font-bold uppercase tracking-widest">Accessibility for Shopify</span>
+            <h1 class="text-5xl md:text-7xl font-extrabold mt-6 mb-8 tracking-tight">Stop losing <span class="gradient-text">20% of your sales</span> to invisible barriers.</h1>
+            <p class="text-xl text-slate-600 mb-10 max-w-2xl mx-auto">We identify and fix accessibility leaks in your store. Calm, manual, and ethically driven growth for mid-market brands.</p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <button class="bg-slate-900 text-white px-8 py-4 rounded-xl font-bold hover:scale-105 transition">Get Your Free 2-Min Audit</button>
+                <button class="border border-slate-200 px-8 py-4 rounded-xl font-bold hover:bg-slate-50 transition">View Our Process</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="problem" class="bg-slate-50 section-padding">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">The "Invisible" Revenue Leak</h2>
+                <p class="text-slate-600 mb-4">Most Shopify owners unknowingly block users with disabilities. Missing alt-text, keyboard traps, and poor contrast aren't just technical errors—they are lost customers.</p>
+                <ul class="space-y-4 font-medium text-slate-700">
+                    <li class="flex items-center gap-2">❌ Screen reader failures during checkout</li>
+                    <li class="flex items-center gap-2">❌ Keyboard navigation traps in menus</li>
+                    <li class="flex items-center gap-2">❌ Low contrast ratios on mobile</li>
+                </ul>
+            </div>
+            <div class="bg-white p-8 rounded-3xl shadow-xl border border-slate-100">
+                <div class="animate__animated animate__pulse animate__infinite text-blue-600 font-mono text-sm mb-4">// AccessoraX Insight</div>
+                <p class="italic text-lg text-slate-800">"Accessibility is not about fear of lawsuits. It's about respecting 1 in 4 people who shop differently."</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding text-center">
+        <h2 class="text-4xl font-bold mb-16">How we make you accessible.</h2>
+        <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+            <div class="p-8 border border-slate-100 rounded-2xl hover:shadow-lg transition">
+                <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-lg flex items-center justify-center mb-6 mx-auto text-xl font-bold">1</div>
+                <h3 class="text-xl font-bold mb-4">Manual Audits</h3>
+                <p class="text-slate-500 text-sm">Real human testing using screen readers and keyboard navigation. No automated generic reports.</p>
+            </div>
+            <div class="p-8 border border-slate-100 rounded-2xl hover:shadow-lg transition">
+                <div class="w-12 h-12 bg-purple-100 text-purple-600 rounded-lg flex items-center justify-center mb-6 mx-auto text-xl font-bold">2</div>
+                <h3 class="text-xl font-bold mb-4">Hands-on Fixes</h3>
+                <p class="text-slate-500 text-sm">We don't just find issues; we fix them. From alt-text to theme-level heading structures.</p>
+            </div>
+            <div class="p-8 border border-slate-100 rounded-2xl hover:shadow-lg transition">
+                <div class="w-12 h-12 bg-green-100 text-green-600 rounded-lg flex items-center justify-center mb-6 mx-auto text-xl font-bold">3</div>
+                <h3 class="text-xl font-bold mb-4">Ongoing Care</h3>
+                <p class="text-slate-500 text-sm">Monthly monitoring to ensure new products or design updates don't break accessibility.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="services" class="bg-slate-900 text-white section-padding">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-3xl font-bold mb-12 border-l-4 border-blue-500 pl-6">Professional Services</h2>
+            <div class="space-y-12">
+                <div class="flex flex-col md:flex-row justify-between items-start border-b border-slate-800 pb-8">
+                    <h3 class="text-2xl font-bold mb-4 md:mb-0">WCAG-Based Audit</h3>
+                    <p class="md:w-1/2 text-slate-400">Comprehensive review of your store’s compliance with modern standards using manual and tool-assisted checks.</p>
+                </div>
+                <div class="flex flex-col md:flex-row justify-between items-start border-b border-slate-800 pb-8">
+                    <h3 class="text-2xl font-bold mb-4 md:mb-0">Contrast & Font Fixes</h3>
+                    <p class="md:w-1/2 text-slate-400">Improving readability without damaging your brand’s aesthetic or design language.</p>
+                </div>
+                <div class="flex flex-col md:flex-row justify-between items-start">
+                    <h3 class="text-2xl font-bold mb-4 md:mb-0">Trust Statements</h3>
+                    <p class="md:w-1/2 text-slate-400">Custom accessibility statements that signal good-faith compliance and brand ethics.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-slate-50">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-12">Why AccessoraX?</h2>
+            <div class="grid md:grid-cols-2 gap-8 text-left">
+                <div class="bg-white p-6 rounded-xl">
+                    <h4 class="font-bold text-blue-600 mb-2">No Scare Tactics</h4>
+                    <p class="text-sm text-slate-600">We don't lead with legal threats. We lead with user experience and brand growth.</p>
+                </div>
+                <div class="bg-white p-6 rounded-xl">
+                    <h4 class="font-bold text-blue-600 mb-2">Manual-First</h4>
+                    <p class="text-sm text-slate-600">Automated widgets miss 70% of issues. We use our eyes and ears to ensure total quality.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages" class="section-padding">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="text-center text-4xl font-bold mb-16">Simple, Productized Pricing.</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                <div class="border border-slate-200 p-10 rounded-3xl">
+                    <h3 class="text-xl font-bold mb-2">The Starter Fix</h3>
+                    <div class="text-4xl font-bold mb-6">$499 <span class="text-sm font-normal text-slate-400">one-time</span></div>
+                    <ul class="space-y-4 text-slate-600 mb-8">
+                        <li>✅ Full Manual Audit</li>
+                        <li>✅ Top 10 High-Impact Fixes</li>
+                        <li>✅ Custom Accessibility Statement</li>
+                    </ul>
+                    <button class="w-full py-4 border border-slate-200 rounded-xl font-bold hover:bg-slate-50">Choose Starter</button>
+                </div>
+                <div class="bg-slate-900 text-white p-10 rounded-3xl relative overflow-hidden">
+                    <div class="absolute top-0 right-0 bg-blue-600 text-[10px] px-3 py-1 font-bold uppercase tracking-widest">Recommended</div>
+                    <h3 class="text-xl font-bold mb-2 text-blue-400">The Peace-of-Mind</h3>
+                    <div class="text-4xl font-bold mb-6">$199 <span class="text-sm font-normal text-slate-500">/ month</span></div>
+                    <ul class="space-y-4 text-slate-400 mb-8">
+                        <li>✅ Ongoing Monthly Monitoring</li>
+                        <li>✅ Unlimited Small Fixes</li>
+                        <li>✅ Quarterly Strategy Calls</li>
+                    </ul>
+                    <button class="w-full py-4 bg-blue-600 rounded-xl font-bold hover:bg-blue-700">Get Protected</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-blue-50 section-padding">
+        <div class="max-w-3xl mx-auto text-center">
+            <h2 class="text-2xl font-bold mb-6 italic">"Our vision is to make the web accessible to everyone, one Shopify store at a time."</h2>
+            <p class="text-slate-600">AccessoraX was founded to help small brands act like enterprise leaders. We prioritize sustainability, professionalism, and long-term ethical growth.</p>
+        </div>
+    </section>
+
+    <footer id="contact" class="bg-white border-t border-slate-100 py-20 px-6">
+        <div class="max-w-4xl mx-auto text-center">
+            <h2 class="text-3xl font-bold mb-4">Ready for your Loom Audit?</h2>
+            <p class="text-slate-500 mb-10">Send us your URL. We’ll record a 2-minute video showing where your store is leaking revenue.</p>
+            <form class="flex flex-col md:flex-row gap-4 max-w-lg mx-auto mb-16">
+                <input type="url" placeholder="yourstore.com" class="flex-1 px-6 py-4 bg-slate-50 rounded-xl outline-none focus:ring-2 ring-blue-500 transition">
+                <button class="bg-blue-600 text-white px-8 py-4 rounded-xl font-bold">Request Video</button>
+            </form>
+            <div class="text-xs text-slate-400 font-medium tracking-widest uppercase">© 2026 AccessoraX — Accessibility First.</div>
+        </div>
+    </footer>
+
+</body>
+</html>
